@@ -1,0 +1,279 @@
+/* Body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2; /* light background */
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ff6600;
+  padding: 10px 20px;
+  width: 100%;
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+.logo {
+  color: white;
+  font-size: 1.5em;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Page content wrapper */
+.page-content {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Feedback form container */
+.feedback-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffffff; /* white card */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Feedback form heading */
+.feedback-container h2 {
+  color: #ff6600;
+}
+
+/* Form styling */
+.feedback-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  
+}
+
+.feedback-container input,
+.feedback-container select,
+.feedback-container textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 1em;
+  background-color: #f9f9f9; /* lighter input background */
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.feedback-container input:focus,
+.feedback-container select:focus,
+.feedback-container textarea:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 5px rgba(255,102,0,0.5);
+  outline: none;
+}
+
+.feedback-container button {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.feedback-container button:hover {
+  background-color: #e65c00;
+}
+
+/* Feedback table */
+.feedback-container table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.feedback-container th,
+.feedback-container td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.feedback-container th {
+  background-color: #ff6600;
+  color: white;
+}
+
+.row-questions {
+  display: flex;
+  gap: 30px; /* space between questions */
+  flex-wrap: wrap; /* wrap on small screens */
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.row-questions .question {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.row-questions .options {
+  display: flex;
+  gap: 15px; /* space between Yes/No options */
+}
+/* Align all form fields including radio buttons */
+.feedback-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Each field container (for radio questions) */
+.row-questions .question {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Options (Yes/No) aligned with other fields */
+.row-questions .options {
+  display: flex;
+  gap: 15px;
+  margin-left: 0; /* ensures alignment with other inputs */
+}
+
+/* Label styling so it doesn’t indent differently */
+.row-questions .question > label {
+  margin: 0; /* remove extra default margins */
+  font-weight: 500;
+}
+/* CoursesPage styles */
+.courses-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.page-title {
+  margin-bottom: 1.5rem;
+  color: #ff6600; /* Demorouter theme */
+}
+
+.courses-grid {
+  display: grid;
+  gap: 1.5rem;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.course-card {
+  background: #fff8f2;
+  border: 1px solid #ffd1a1;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.notes-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.notes-btn:hover {
+  background-color: #e65a00;
+}
+
+/* NotesModal styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.pdf-viewer-container {
+  flex: 1;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.loading-text {
+  color: gray;
+  margin-bottom: 0.5rem;
+}
+
+.close-btn {
+  margin-top: 1rem;
+  align-self: center;
+  background-color: #ff6600;
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background-color: #e65a00;
+}
+
+
+
+
+
+
+
+
+
